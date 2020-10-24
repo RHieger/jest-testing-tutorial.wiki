@@ -4,7 +4,9 @@ This page contains ancillary study resources taking a deeper look into the anato
 
 ### [Behavior-Driven Development](https://en.wikipedia.org/wiki/Behavior-driven_development)  
 
-> **NOTE:** The Jest Testing Framework utilizes Behavior-Driven Development.
+> **NOTE:** The Jest Testing Framework utilizes Behavior-Driven Development. This mode of software development is a superset and further development of its predecessor, Test-Driven Development.  
+
+### [Test-Driven Development](https://en.wikipedia.org/wiki/Test-driven_development)  
 
 ***
 
