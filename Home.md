@@ -8,11 +8,11 @@ a quotient and another for returning the remainder, using the modulo operator.
 
 As I proceed through this tutorial, I will be posting further study resources, and perhaps links to other useful tutorials, and/or tools which may be used in JavaScript unit testing, on the following pages:
 
-### [Study Resources](https://github.com/RHieger/jest-testing-tutorial/wiki/Study_Resources)  
+### [Study Resources](https://github.com/RHieger/jest-testing-tutorial/wiki/Study-Resources)  
 
-### [Additional Useful Tutorials](https://github.com/RHieger/jest-testing-tutorial/wiki/Additional_Useful_Tutorials)  
+### [Additional Useful Tutorials](https://github.com/RHieger/jest-testing-tutorial/wiki/Additional-Useful-Tutorials)  
 
-### [Unit Testing Tools](https://github.com/RHieger/jest-testing-tutorial/wiki/Unit_Testing_Tools)  
+### [Unit Testing Tools](https://github.com/RHieger/jest-testing-tutorial/wiki/Unit-Testing-Tools)  
 
 ***
 
